@@ -1,5 +1,7 @@
 Welcome to the **podcasts** wiki!
 
+* [Как запустить свой подкаст, руководство для начинающих](https://habr.com/ru/company/audiomania/blog/440502/)
+
 * [Anchor is the easiest way to make a podcast, ever.](https://anchor.fm/)
   * free single podcast
   * [podcast "Программа дистанционного обучения р. Менахема-Михаеля Гитика"](https://anchor.fm/mmgitik)
