@@ -7,3 +7,4 @@ Welcome to the **podcasts** wiki!
   * [podcast "Программа дистанционного обучения р. Менахема-Михаеля Гитика"](https://anchor.fm/mmgitik)
 * [podcast-hosting](https://www.adamenfroy.com/podcast-hosting)
 * [online downloader from youtube](https://www.y2mate.com/en3)
+* [online audio compressor](https://www.onlineconverter.com/compress-mp3)
